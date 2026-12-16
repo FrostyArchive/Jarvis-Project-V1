@@ -1,0 +1,132 @@
+:root {
+  --bg: #02060c;
+  --bg-deep: #010409;
+  --bg-top: #071d2f;
+  --bg-boot: #0a2436;
+  --bg-mid: #040d16;
+  --bg-low: #01050a;
+  --panel: rgba(8, 23, 37, 0.78);
+  --panel-solid: #071522;
+  --panel-raised: rgba(13, 37, 52, 0.86);
+  --surface-rgb: 8 23 37;
+  --surface-hover-rgb: 13 37 52;
+  --surface-deep-rgb: 5 14 25;
+  --glow-a-rgb: 56 143 166;
+  --glow-b-rgb: 224 166 88;
+  --line-rgb: 106 229 255;
+  --line: rgba(106, 229, 255, 0.16);
+  --line-strong: rgba(106, 232, 255, 0.34);
+  --accent-rgb: 89 226 255;
+  --accent-soft-rgb: 135 234 255;
+  --accent-bright-rgb: 172 241 255;
+  --accent-deep-rgb: 69 176 199;
+  --cyan: #59e2ff;
+  --cyan-soft: #87eaff;
+  --accent-pale: #d5f7ff;
+  --ice: #e8fcff;
+  --on-accent: #010409;
+  --accent-2-rgb: 255 187 92;
+  --amber: #ffbb5c;
+  --amber-soft: rgba(255, 187, 92, 0.14);
+  --accent-2-bright: #ffd8a0;
+  --accent-2-deep: #eaac54;
+  --accent-2-pale: #ffe3ba;
+  --on-accent-2: #1f160b;
+  --red: #ff6b7d;
+  --red-rgb: 255 107 125;
+  --red-soft: #ff9faa;
+  --red-pale: #ffd4d9;
+  --green: #59f0c2;
+  --green-rgb: 89 240 194;
+  --text: #d9edf7;
+  --muted: #83a8bb;
+  --faint: #587487;
+  --font-display: "Orbitron", "Rajdhani", system-ui, sans-serif;
+  --font-ui: "Rajdhani", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  --font-mono: "Share Tech Mono", "Cascadia Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg,
+canvas {
+  display: block;
+}
+
+a {
+  color: var(--cyan-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgb(var(--accent-rgb) / 0.3);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--accent-rgb) / 0.24);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--accent-rgb) / 0.42);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
